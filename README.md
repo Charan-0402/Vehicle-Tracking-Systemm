@@ -67,8 +67,8 @@ https://maps.google.com/?q=17.3850,78.4867
 
 ## Circuit Diagram
 
-![Circuit Diagram](images/Circuit_Diagram.png)
+![Block Diagram](images/block.png)
 
 ## Final Prototype
 
-![Prototype](images/Prototype.jpg)
+![Prototype](images/system.jpg)
